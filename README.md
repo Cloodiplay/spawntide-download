@@ -11,7 +11,7 @@ For Windows 10 and 11. One small file, no account needed.
 *The first version is not online yet, so the download only works in a few days.*
 
 1. Open the downloaded file. Windows doesn't know our game yet and shows a blue window: choose **More info**, then **Run anyway**.
-2. Click **Install**. The launcher loads the game, about 1 GB.
+2. Click **Install**. The launcher loads the game, about 500 MB.
 3. Click **Play**.
 
 The launcher puts a shortcut on your desktop. Always start Spawntide from there, then you automatically have the newest version, the same one as your friends.
