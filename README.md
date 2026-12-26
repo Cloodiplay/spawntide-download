@@ -1,4 +1,4 @@
-<p align="center"><img src="pictures/sea.jpg" alt="A small striped fish swims past the head of a huge tiger shark" width="100%"></p>
+<p align="center"><img src="pictures/sea.jpg" alt="Spawntide: the scarred head of a tiger shark" width="100%"></p>
 
 # Spawntide
 
